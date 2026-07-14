@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Birthday Surprise ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- Floating Love Symbols -->
+
+<div class="hearts">
+
+<span>❤️</span>
+<span>💖</span>
+<span>💕</span>
+<span>💗</span>
+<span>💓</span>
+<span>💝</span>
+
+</div>
+
+
+
+<!-- Flowers -->
+
+<div class="flowers">
+
+🌸 🌹 🌺 🌷 🌻 🌸 🌹
+
+</div>
+
+
+
+
+<div class="container">
+
+
+<!-- QUESTIONS SECTION -->
+
+<div id="questions">
+
+
+<h1>🎂 A Small Surprise For You 🎂</h1>
+
+
+<h2>Before your surprise answer these 💕</h2>
+
+
+
+<p>
+1. Do you know you are a special person in my life? ❤️
+</p>
+
+<button onclick="questionOne()">
+Yes ❤️
+</button>
+
+
+
+<div id="second" class="hide">
+
+<p>
+2. Do you promise to always keep smiling? 😊
+</p>
+
+<button onclick="questionTwo()">
+Yes 😊
+</button>
+
+</div>
+
+
+
+
+<div id="third" class="hide">
+
+
+<p>
+3. Are you ready for your surprise? 🎁
+</p>
+
+
+<button onclick="showSurprise()">
+Yes, show me 💖
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<!-- BIRTHDAY SURPRISE -->
+
+
+<div id="surprise" class="hide">
+
+
+<h1>
+🎉 Happy Birthday My Dear Friend 🎉
+</h1>
+
+
+
+<h2>
+❤️ To My Amazing Online Friend ❤️
+</h2>
+
+
+
+<p>
+
+Even though we are far away,
+you have become a very special person in my life.
+
+</p>
+
+
+
+<p>
+
+Thank you for all the smiles,
+beautiful conversations and memories we share.
+
+</p>
+
+
+
+<p>
+
+Distance doesn't matter when the friendship is true.
+A good friend is a precious gift in life. 💕
+
+</p>
+
+
+
+<p>
+
+On your special day, I wish you endless happiness,
+success, good health and a future full of dreams.
+
+</p>
+
+
+
+<h2>
+Always keep smiling ❤️
+</h2>
+
+
+
+<button onclick="showLife()">
+Read A Beautiful Life Message 🌸
+</button>
+
+
+</div>
+
+
+
+
+
+<!-- LIFE MESSAGE -->
+
+
+<div id="life" class="hide">
+
+
+<h1>
+🌸 A Message About Life 🌸
+</h1>
+
+
+
+<p>
+
+Life is a beautiful journey filled with happiness,
+challenges, failures and success.
+
+</p>
+
+
+
+<p>
+
+Every problem teaches us something valuable.
+Never give up because difficult times make us stronger.
+
+</p>
+
+
+
+<p>
+
+Never compare your life with others.
+Everyone has their own journey and their own timing.
+
+</p>
+
+
+
+<p>
+
+Believe in yourself, follow your dreams,
+and keep working hard. Small steps every day
+create a beautiful future.
+
+</p>
+
+
+
+<p>
+
+Always respect your parents,
+value true friendships and be grateful
+for every small happiness.
+
+</p>
+
+
+
+<h2>
+
+"Your story is special.
+Keep writing it with confidence." 💖
+
+</h2>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+<script>
+
+
+function questionOne(){
+
+document.getElementById("second").style.display="block";
+
+}
+
+
+
+function questionTwo(){
+
+document.getElementById("third").style.display="block";
+
+}
+
+
+
+function showSurprise(){
+
+
+document.getElementById("questions").style.display="none";
+
+
+document.getElementById("surprise").style.display="block";
+
+
+}
+
+
+
+
+function showLife(){
+
+
+document.getElementById("life").style.display="block";
+
+
+}
+
+</script>
+
+
+
+</body>
+
+</html>
